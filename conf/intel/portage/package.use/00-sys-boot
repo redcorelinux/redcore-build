@@ -2,3 +2,4 @@
 
 sys-boot/grub device-mapper mount truetype multislot
 sys-boot/plymouth -gtk
+sys-boot/refind hfs ntfs
