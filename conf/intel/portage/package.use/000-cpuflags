@@ -1,0 +1,4 @@
+# This file has been automatically generated, do not edit.
+
+# AVX && AVX2
+dev-util/claude-code CPU_FLAGS_X86: avx avx2
