@@ -1,7 +1,7 @@
 # This file has been automatically generated, do not edit.
 
-dev-build/libtool -~amd64
+# dev-build/libtool -~amd64 (temporarily allow ~arch)
 sys-devel/binutils -~amd64
 sys-devel/gcc -~amd64
 sys-libs/binutils-libs -~amd64
-sys-libs/glibc -~amd64
+# sys-libs/glibc -~amd64 (temporarily allow ~arch)
