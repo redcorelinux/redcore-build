@@ -9,5 +9,5 @@ sys-devel/gcc:15
 <sys-kernel/linux-headers-6.18
 >=sys-kernel/linux-headers-6.19
 >=sys-libs/binutils-libs-2.48
-<sys-libs/glibc-2.43
+<sys-libs/glibc-2.44
 >=sys-libs/glibc-2.45
