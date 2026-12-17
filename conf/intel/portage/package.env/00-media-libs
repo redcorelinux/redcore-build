@@ -1,5 +1,4 @@
 # This file has been automatically generated, do not edit.
 
 media-libs/libaom 00-disable-sse-avx.conf
-media-libs/openal 00-openal-no-werror-undef.conf
 media-libs/x264 00-omit-frame-pointer.conf
